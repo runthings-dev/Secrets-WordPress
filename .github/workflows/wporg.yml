@@ -1,4 +1,4 @@
-# runthings-wp-build:wporg v1.0.0
+# runthings-wp-build:wporg v1.0.0-custom
 # If customized, add -custom to version (e.g., v1.0.0-custom) to prevent overwrites
 name: Deploy to WP.org
 
@@ -17,6 +17,7 @@ jobs:
     uses: runthings-dev/.github/.github/workflows/wporg-svn-deploy.yml@v1
     with:
       ref: ${{ inputs.ref || github.ref }}
+      plugin_slug: runthings-secrets
     secrets:
       WPORG_USERNAME: ${{ secrets.WPORG_USERNAME }}
       WPORG_PASSWORD: ${{ secrets.WPORG_PASSWORD }}
