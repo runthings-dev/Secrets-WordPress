@@ -147,6 +147,10 @@ When you enable reCAPTCHA in the plugin settings, it will send user data, such a
 
 ## Changelog
 
+### 1.9.2 - 30th November 2026
+
+- Updated WordPress tested-up-to metadata to 7.2.
+
 ### 1.9.1 - 16th November 2026
 
 - Updated WordPress tested-up-to metadata to 7.1.
