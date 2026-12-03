@@ -1,0 +1,10 @@
+{
+  "$schema": "https://playground.wordpress.net/blueprint-schema.json",
+  "landingPage": "/",
+  "steps": [
+    {
+      "step": "runPHP",
+      "code": "<?php\nrequire '/wordpress/wp-load.php';\n\n$pages = [\n    'add' => ['Add Secret', 'add-secret'],\n    'created' => ['Secret Created', 'secret-created'],\n    'view' => ['View Secret', 'view-secret'],\n];\n\nforeach ($pages as $option => [$title, $block]) {\n    $page_id = wp_insert_post([\n        'post_title' => $title,\n        'post_name' => $block,\n        'post_type' => 'page',\n        'post_status' => 'publish',\n        'post_content' => '<!-- wp:runthings-secrets/' . $block . ' /-->',\n    ], true);\n\n    if (is_wp_error($page_id)) {\n        throw new RuntimeException($page_id->get_error_message());\n    }\n\n    update_option('runthings_secrets_' . $option . '_page', $page_id);\n}\n\nupdate_option('show_on_front', 'page');\nupdate_option('page_on_front', get_option('runthings_secrets_add_page'));"
+    }
+  ]
+}
