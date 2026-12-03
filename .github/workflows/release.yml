@@ -1,4 +1,4 @@
-# runthings-wp-build:release v1.0.0
+# runthings-wp-build:release v1.0.0-custom
 # If customized, add -custom to version (e.g., v1.0.0-custom) to prevent overwrites
 name: Release (GitHub)
 
@@ -13,3 +13,5 @@ permissions:
 jobs:
   release:
     uses: runthings-dev/.github/.github/workflows/plugin-release.yml@v1
+    with:
+      composer_build: true

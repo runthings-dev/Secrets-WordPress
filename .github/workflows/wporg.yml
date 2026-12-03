@@ -18,6 +18,7 @@ jobs:
     with:
       ref: ${{ inputs.ref || github.ref }}
       plugin_slug: runthings-secrets
+      composer_build: true
     secrets:
       WPORG_USERNAME: ${{ secrets.WPORG_USERNAME }}
       WPORG_PASSWORD: ${{ secrets.WPORG_PASSWORD }}
