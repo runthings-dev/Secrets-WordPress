@@ -165,16 +165,21 @@ When you enable reCAPTCHA in the plugin settings, it will send user data, such a
 
 == Upgrade Notice ==
 
+= 1.9.3 =
+Fixes fatal errors when loading the plugin from a release package and restores tooltip styling.
+
 = 1.9.2 =
 Updates WordPress tested-up-to metadata to 7.2.
 
 = 1.9.1 =
 Updates WordPress tested-up-to metadata to 7.1.
 
-= 1.9.0 =
-Adds admin settings for default expiration and max views, consolidates form filters, and improves autoload performance.
-
 == Changelog ==
+
+= 1.9.3 - 3rd December 2026 =
+* Added a WordPress Playground preview for trying the secret creation and viewing flow.
+* Fixed plugin startup errors caused by missing dependencies in release packages and mismatched file paths on case-sensitive servers.
+* Restored tooltip styling on the Add Secret, Secret Created, and View Secret pages.
 
 = 1.9.2 - 30th November 2026 =
 * Updated WordPress tested-up-to metadata to 7.2.
