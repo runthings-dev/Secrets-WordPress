@@ -7,7 +7,7 @@ namespace RunthingsSecrets;
  * Plugin URI: https://runthings.dev/wordpress-plugins/secrets/
  * Repository URI: https://github.com/runthings-dev/Secrets-WordPress
  * Description: Share secrets securely
- * Version: 1.9.2
+ * Version: 1.9.3
  * Author: runthingsdev
  * Author URI: https://runthings.dev/
  * License: GPLv3 or later
@@ -18,7 +18,7 @@ namespace RunthingsSecrets;
  * Domain Path: /languages
  */
 /*
-Copyright 2023-2025 Matthew Harris
+Copyright 2023 Matthew Harris
 
 This program is free software; you can redistribute it and/or modify
 it under the terms of the GNU General Public License, version 3, as
@@ -41,7 +41,7 @@ define('RUNTHINGS_SECRETS_PLUGIN_DIR', plugin_dir_path(__FILE__));
 define('RUNTHINGS_SECRETS_PLUGIN_DIR_INCLUDES', plugin_dir_path(__FILE__) . "includes/");
 define('RUNTHINGS_SECRETS_PLUGIN_URL', plugins_url('', __FILE__));
 
-define('RUNTHINGS_SECRETS_PLUGIN_VERSION', '1.9.2');
+define('RUNTHINGS_SECRETS_PLUGIN_VERSION', '1.9.3');
 
 // Load Composer autoloader
 require_once RUNTHINGS_SECRETS_PLUGIN_DIR . 'vendor/autoload.php';

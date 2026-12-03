@@ -6,7 +6,7 @@ Tested up to: 7.2
 Requires PHP: 7.2
 License: GPLv3 or later
 License URI: https://www.gnu.org/licenses/gpl-3.0.html
-Stable tag: 1.9.2
+Stable tag: 1.9.3
 
 Securely share secrets with a time-limited URL, avoiding passwords in chats or emails.
 
