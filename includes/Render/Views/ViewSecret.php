@@ -143,7 +143,7 @@ class ViewSecret
 
         public function enqueue_styles()
         {
-            $tippy_url = RUNTHINGS_SECRETS_PLUGIN_URL . '/vendor/tippy/tippy.css';
+            $tippy_url = RUNTHINGS_SECRETS_PLUGIN_URL . '/assets/vendor/tippy/tippy.css';
             wp_enqueue_style('tippy', $tippy_url, array(), RUNTHINGS_SECRETS_PLUGIN_VERSION, 'all');
 
             $style_url = RUNTHINGS_SECRETS_PLUGIN_URL . '/css/runthings-secrets-shared.css';

@@ -111,7 +111,7 @@ class AddSecret
 
         public function maybe_enqueue_form_styles()
         {
-            $tippy_url = RUNTHINGS_SECRETS_PLUGIN_URL . '/vendor/tippy/tippy.css';
+            $tippy_url = RUNTHINGS_SECRETS_PLUGIN_URL . '/assets/vendor/tippy/tippy.css';
             wp_enqueue_style('tippy', $tippy_url, array(), RUNTHINGS_SECRETS_PLUGIN_VERSION, 'all');
 
             if (get_option('runthings_secrets_enqueue_form_styles', 1) == 1) {
